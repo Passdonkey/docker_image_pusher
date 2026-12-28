@@ -1,1 +1,2 @@
-gcpaas/dataroom:latest
+chrisvel/tududi:latest
+postgres:16-alpine
